@@ -196,10 +196,10 @@ export function InfoModal({ activeTab, onChangeTab, onClose, invariants }: InfoM
                 >
                   <h3 className="font-semibold">Stack</h3>
                   <ul className="mt-1.5 space-y-1" style={{ color: 'var(--ink-secondary)' }}>
-                    <li>• React 19 + TypeScript (strict)</li>
-                    <li>• Vite 6 + Tailwind CSS v4</li>
+                    <li>• React 19 + TypeScript 7 (strict)</li>
+                    <li>• Vite 8 + Tailwind CSS v4</li>
                     <li>• Editable JSON word lists (src/data/)</li>
-                    <li>• Vitest (32 automated unit &amp; sample checks)</li>
+                    <li>• Vitest 5 (32 automated unit &amp; sample checks)</li>
                     <li>• Vercel static hosting + strict CSP headers</li>
                   </ul>
                 </div>

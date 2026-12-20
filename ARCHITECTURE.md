@@ -1,6 +1,6 @@
 # Product Architecture & Technical Decisions
 
-BriefReady is a zero-backend, deterministic static web app built with React 19, TypeScript (strict), Vite, Tailwind CSS v4, and Vitest.
+BriefReady is a zero-backend, deterministic static web app built with React 19.3, TypeScript 7.1 (strict), Vite 8.4, Tailwind CSS 4.3, and Vitest 5.1.
 
 ---
 
