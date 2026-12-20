@@ -1,0 +1,28 @@
+{
+  "groupOrder": ["scope", "timeline", "responsibilities", "constraints", "style"],
+  "groupLabels": {
+    "scope": "Scope & Deliverables",
+    "timeline": "Timeline & Content",
+    "responsibilities": "Approval & Ownership",
+    "constraints": "Constraints & Budget",
+    "style": "Design Direction"
+  },
+  "defaultMaxQuestions": 6,
+  "templates": {
+    "chat": {
+      "label": "WhatsApp / Slack",
+      "opening": "Thanks for sending this over! Before I share a quote and timeline, could you confirm a few quick points?",
+      "closing": "Once you reply, I'll lock in the brief and send over the plan."
+    },
+    "email": {
+      "label": "Concise email",
+      "opening": "Hi,\n\nThanks for sharing the project details. To make sure we quote accurately and start without guesswork, could you clarify these points?",
+      "closing": "Reply inline or with quick bullets—once confirmed, I'll share the final scope, timeline, and quote.\n\nBest,"
+    },
+    "formal": {
+      "label": "Formal discovery",
+      "opening": "Hello,\n\nThank you for your project brief. Before finalizing the statement of work, schedule, and estimate, please confirm the following open decisions:",
+      "closing": "Your answers will let us document the agreed requirements and proceed with next steps.\n\nKind regards,"
+    }
+  }
+}

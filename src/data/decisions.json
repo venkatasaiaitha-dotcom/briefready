@@ -1,0 +1,192 @@
+[
+  {
+    "id": "project_type",
+    "label": "Project & Deliverable Type",
+    "shortLabel": "Deliverable",
+    "group": "scope",
+    "priority": 1,
+    "coreQuestion": true,
+    "briefHeading": "Project Type",
+    "description": "What kind of website, app, or deliverable the client is asking to build or redesign.",
+    "rules": [
+      { "id": "PT-01", "type": "phrase", "terms": ["marketing website", "company website", "business website", "portfolio website", "portfolio site", "brochure site", "bakery website", "clinic site", "studio site", "event website", "course portal", "online course portal", "web app", "web application", "mobile app", "e-commerce store", "ecommerce store", "online store", "shopify store", "online shop", "landing page", "microsite", "single-page site", "one-page site", "dashboard", "internal tool", "saas app", "redesign"] },
+      { "id": "PT-02", "type": "phrase", "terms": ["website", "web site", "site", "webapp", "portal", "storefront"] },
+      { "id": "PT-03", "type": "regex", "pattern": "\\b(rebrand|redesign|revamp|rebuild|refresh|overhaul)\\b(?:\\s+(?:our|the|my|an|a|existing))?(?:\\s+[a-z-]+){0,3}\\s+\\b(website|site|store|app|portal|page)\\b" },
+      { "id": "PT-04", "type": "regex", "pattern": "\\b(build|create|design|develop|make|launch|ship)\\b\\s+(?:me|us\\s+)?(?:a|an|the|our)?\\s*(?:[a-z0-9-]+\\s+){0,3}(website|site|app|store|portal|page|platform|tool)\\b" }
+    ],
+    "questionMissing": "What kind of deliverable do you need (for example, a marketing website, web app, store, or redesign)?",
+    "questionUnclear": "Can you confirm the exact type of deliverable you want built?",
+    "questionContradiction": "Your request describes conflicting deliverables. Which exact deliverable is in scope?"
+  },
+  {
+    "id": "pages",
+    "label": "Pages & Sections",
+    "shortLabel": "Pages",
+    "group": "scope",
+    "priority": 2,
+    "coreQuestion": true,
+    "briefHeading": "Pages & Sections",
+    "description": "How many pages are required and which specific pages or sections belong in version one.",
+    "rules": [
+      { "id": "PG-01", "type": "regex", "pattern": "\\b(\\d+|one|two|three|four|five|six|seven|eight|nine|ten|single|one-page)\\s*[- ]?\\s*pages?\\b" },
+      { "id": "PG-02", "type": "regex", "pattern": "\\b(a few|some|several|couple of|multiple|various|handful of)\\s+(pages|sections|screens)\\b", "forceVague": true },
+      { "id": "PG-03", "type": "phrase", "terms": ["home page", "homepage", "about page", "contact page", "pricing page", "services page", "menu page", "faq page", "faq section", "team page", "doctor profiles page", "class schedule page", "product catalog", "product pages", "case studies", "testimonials section", "hero section", "landing section", "portfolio gallery", "project gallery", "careers page", "privacy policy", "terms page", "old forum", "forum", "blog", "blogs", "news section", "journal", "docs page", "documentation"] },
+      { "id": "PG-04", "type": "regex", "pattern": "\\b(home|about|contact|pricing|services|menu|work|projects|faq|blog|careers|team|gallery|schedule|catalog|shop|store|forum|docs)\\s*[,/]\\s*(?:and\\s+)?(home|about|contact|pricing|services|menu|work|projects|faq|blog|careers|team|gallery|schedule|catalog|shop|store|forum|docs)\\b" },
+      { "id": "PG-05", "type": "phrase", "terms": ["pages:", "sections:", "screens:"] }
+    ],
+    "questionMissing": "Which pages or sections do you need in the first version?",
+    "questionUnclear": "Can you confirm the exact list of pages and sections to include (and any to leave out)?",
+    "questionContradiction": "Your message gives conflicting instructions about pages/sections. Which ones should actually be included?"
+  },
+  {
+    "id": "features",
+    "label": "Features & Functionality",
+    "shortLabel": "Features",
+    "group": "scope",
+    "priority": 3,
+    "coreQuestion": true,
+    "briefHeading": "Features & Functionality",
+    "description": "What visitors or admins must be able to do (forms, booking, accounts, payments, CMS, etc.).",
+    "rules": [
+      { "id": "FT-01", "type": "phrase", "terms": ["contact form", "inquiry form", "enquiry form", "rsvp form", "lead form", "signup form", "sign-up form", "waitlist form", "booking calendar", "booking widget", "booking system", "appointment booking", "scheduling widget", "newsletter signup", "newsletter", "shopping cart", "checkout", "stripe checkout", "payment gateway", "payment integration", "online payments", "payments", "subscriptions", "student login", "user login", "user accounts", "authentication", "sign in", "login", "admin panel", "admin dashboard", "cms", "headless cms", "content management", "site search", "search bar", "filtering", "filters", "video hosting", "file upload", "live chat", "chatbot", "analytics", "google analytics", "multi-language support", "multi-language", "multilingual", "localization", "dark mode", "maps integration", "google maps", "email notifications", "pdf export", "csv export", "api integration", "crm integration", "calculator", "quiz"] },
+      { "id": "FT-02", "type": "regex", "pattern": "\\b(a shop|online shop|e-commerce|ecommerce|store feature|cart)\\b" },
+      { "id": "FT-03", "type": "regex", "pattern": "\\b(some|basic|standard|usual|simple|typical)\\s+(features|functionality|functions|integrations)\\b", "forceVague": true },
+      { "id": "FT-04", "type": "phrase", "terms": ["basic features", "core features", "standard features", "features:"] }
+    ],
+    "questionMissing": "What must visitors be able to do on the site (for example, submit a form, book, log in, or pay)?",
+    "questionUnclear": "Which features are required for launch versus optional or excluded?",
+    "questionContradiction": "Your request both includes and excludes or hesitates on a feature. Should it be in version one?"
+  },
+  {
+    "id": "definition_of_done",
+    "label": "Definition of Done",
+    "shortLabel": "Done criteria",
+    "group": "scope",
+    "priority": 4,
+    "coreQuestion": true,
+    "briefHeading": "Definition of Done",
+    "description": "Measurable handover and acceptance criteria that signal when the project is complete.",
+    "rules": [
+      { "id": "DD-01", "type": "phrase", "terms": ["definition of done", "acceptance criteria", "done when", "complete when", "ready to sign off", "sign-off criteria", "success criteria", "considered done", "handover", "handoff", "source code", "github repo", "repo transferred", "transferred to our account", "documentation included", "training call", "walkthrough video", "tested on mobile and desktop", "mobile and desktop tested", "cross-browser tested", "qa tested", "lighthouse score", "zero critical bugs", "deployed and live", "live and tested", "live on our domain", "deployed to", "seo checklist"] },
+      { "id": "DD-02", "type": "regex", "pattern": "\\blighthouse\\b[^.,;\\n]{0,25}\\b(\\d{2,3})\\b" },
+      { "id": "DD-03", "type": "regex", "pattern": "\\b(accepted|finished|complete|done)\\s+(when|once|after)\\b" }
+    ],
+    "questionMissing": "How will we know the project is complete and ready to sign off (for example, deployed live, mobile-tested, and source code handed over)?",
+    "questionUnclear": "What specific acceptance criteria must pass before you consider the work done?",
+    "questionContradiction": "Your acceptance criteria conflict. Which checks define final sign-off?"
+  },
+  {
+    "id": "deadline",
+    "label": "Deadline & Launch Date",
+    "shortLabel": "Deadline",
+    "group": "timeline",
+    "priority": 5,
+    "coreQuestion": true,
+    "briefHeading": "Timeline & Deadline",
+    "description": "Explicit target delivery or launch date, duration, or vague urgency wording.",
+    "rules": [
+      { "id": "DL-01", "type": "regex", "pattern": "\\b(20\\d{2}-\\d{2}-\\d{2}|\\d{1,2}/\\d{1,2}/20\\d{2})\\b" },
+      { "id": "DL-02", "type": "regex", "pattern": "\\b(?:by|before|on|launch(?:ing)?\\s+on|target(?:\\s+launch)?\\s+(?:is|date\\s+is)?|due(?:\\s+date\\s+is)?|deadline\\s+is)\\s+(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*20\\d{2})?\\b" },
+      { "id": "DL-03", "type": "regex", "pattern": "\\b(?:by|before|on|due)\\s+\\d{1,2}(?:st|nd|rd|th)?\\s+(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)(?:,?\\s*20\\d{2})?\\b" },
+      { "id": "DL-04", "type": "regex", "pattern": "\\b(?:in|within)\\s+(\\d+|one|two|three|four|five|six|seven|eight|nine|ten|twelve)\\s+(days?|weeks?|months?)\\b" },
+      { "id": "DL-05", "type": "regex", "pattern": "\\b(deadline|launch|live|deliver(?:y|ed)?|finish(?:ed)?|due|go live|ship)\\b[^.,;\\n]{0,20}\\b(quickly|quick|asap|soon|soonest|urgent|urgently|fast|shortly|right away|immediately|yesterday|flexible|open-ended|next quarter|next month|end of month|end of week|this week|tomorrow)\\b", "forceVague": true },
+      { "id": "DL-06", "type": "phrase", "terms": ["asap", "as soon as possible", "quickly", "soonest", "urgently", "urgent deadline", "deadline is flexible", "flexible timeline", "flexible deadline", "no rush", "whenever", "next quarter", "sometime next month", "deadline", "launch date", "target launch", "go live", "turnaround"], "checkVague": true },
+      { "id": "DL-07", "type": "regex", "pattern": "\\b(?:by|on|before)\\s+(?:this\\s+|next\\s+)?(monday|tuesday|wednesday|thursday|friday|saturday|sunday|eod|end of the week)\\b" },
+      { "id": "DL-08", "type": "phrase", "terms": ["soon", "urgent", "fast", "shortly", "right away", "immediately"], "forceVague": true }
+    ],
+    "questionMissing": "What exact date do you need the project delivered or launched by?",
+    "questionUnclear": "What exact calendar date are you targeting for delivery or launch?",
+    "questionContradiction": "Your message mentions conflicting timelines. Which single target date should we plan around?"
+  },
+  {
+    "id": "content",
+    "label": "Content & Assets",
+    "shortLabel": "Content",
+    "group": "timeline",
+    "priority": 6,
+    "coreQuestion": true,
+    "briefHeading": "Content & Assets",
+    "description": "Who supplies text/copy, photos, videos, logos, and brand assets, and when they will arrive.",
+    "rules": [
+      { "id": "CT-01", "type": "regex", "pattern": "\\b(i|we|our team|the client|client|marketing team|founder|owner|copywriter|photographer|in-house|[a-z]+)(?:'ll|\\s+will|\\s+can|\\s+are going to)?\\s+(?:provide|supply|send|share|deliver|write|handle|furnish|prepare)\\s+(?:all\\s+|the\\s+|our\\s+|final\\s+)*(?:text|copy|content|photos|images|photography|pictures|videos|assets|brand assets|logo|logos|product data|menu items|descriptions)\\b" },
+      { "id": "CT-02", "type": "phrase", "terms": ["copy is ready", "content is ready", "images are ready", "photos are ready", "logo already ready", "logo is ready", "brand assets attached", "assets included", "client provides content", "client supplies copy", "write the copy", "source stock photos", "stock images", "who provides images", "who provides content", "who provides copy", "content and images", "text and images", "copy and photos", "all copy and photos", "all text and photos"] },
+      { "id": "CT-03", "type": "regex", "pattern": "\\b(content|copy|text|images|photos|logo|brand assets)\\b[^.,;\\n]{0,25}\\b(tbd|tbc|not ready|pending|still working|later|unsure|to be decided|from you|for us)\\b", "forceHedge": true }
+    ],
+    "questionMissing": "Who will provide the text, images, logo, and other brand assets (and when will they be ready)?",
+    "questionUnclear": "Can you confirm who is responsible for supplying final copy and images, and when we will receive them?",
+    "questionContradiction": "Your request gives conflicting notes about content ownership. Who is supplying the final copy and images?"
+  },
+  {
+    "id": "approval",
+    "label": "Approval & Decision Maker",
+    "shortLabel": "Approval",
+    "group": "responsibilities",
+    "priority": 7,
+    "coreQuestion": true,
+    "briefHeading": "Approval & Sign-Off",
+    "description": "Who has authority to review milestones and give final sign-off on scope, design, and launch.",
+    "rules": [
+      { "id": "AP-01", "type": "regex", "pattern": "\\b([A-Z][a-z]+|I|i|we|our\\s+[a-z]+|the\\s+[a-z]+|director|founder|owner|manager|ceo|cto|lead|stakeholder|committee|board|team)\\b(?:'ll|\\s+will|\\s+is\\s+going\\s+to|\\s+handles?|\\s+gives?|\\s+owns?)?\\s+(?:final\\s+)?(?:approve|approves|approval|sign[- ]off|signs[- ]off|signing\\s+off|decision[- ]maker)\\b" },
+      { "id": "AP-02", "type": "phrase", "terms": ["final approval", "final sign-off", "final sign off", "signs off", "sign off", "decision maker", "decision-maker", "approves everything", "approves final", "approval process", "review rounds", "stakeholder approval", "handle final sign-off", "handle sign-off"] },
+      { "id": "AP-03", "type": "regex", "pattern": "\\b(approve|approves|approval|sign[- ]off)\\b" }
+    ],
+    "questionMissing": "Who is the single decision maker who approves scope, design, and final launch?",
+    "questionUnclear": "Can you confirm who holds final sign-off authority (and whether multiple stakeholders must agree)?",
+    "questionContradiction": "There are conflicting details about who approves the project. Who gives final sign-off?"
+  },
+  {
+    "id": "constraints",
+    "label": "Technical Constraints & Platforms",
+    "shortLabel": "Constraints",
+    "group": "constraints",
+    "priority": 8,
+    "coreQuestion": false,
+    "briefHeading": "Constraints & Platforms",
+    "description": "Required stack, CMS/platform, hosting, browser support, accessibility, domain, or URL rules.",
+    "rules": [
+      { "id": "CN-01", "type": "phrase", "terms": ["webflow", "wordpress", "shopify", "squarespace", "wix", "framer", "next.js", "nextjs", "react", "vue", "astro", "tailwind", "typescript", "vercel", "netlify", "aws", "cloudflare", "mobile-responsive", "mobile responsive", "responsive design", "mobile-first", "wcag aa", "wcag", "accessible", "accessibility", "gdpr", "hipaa", "keep the current domain", "keep current domain", "existing domain", "preserve urls", "keep existing urls", "301 redirects", "redirects", "seo friendly", "seo-friendly", "fast loading", "no wordpress", "no wix", "custom code", "static site", "existing brand domain", "domain and urls"] },
+      { "id": "CN-02", "type": "regex", "pattern": "\\b(built in|build in|build on|host on|hosted on|deployed to|deploy on|using|use|must be|must support|keep the|preserve)\\b\\s+(?:our\\s+|the\\s+)?(webflow|wordpress|shopify|framer|react|next\\.js|nextjs|vercel|netlify|cloudflare|current domain|existing domain|urls)\\b" }
+    ],
+    "questionMissing": "Are there any required platforms, hosting providers, accessibility standards, or URL/domain constraints?",
+    "questionUnclear": "Which technical or platform constraints are mandatory versus preferences?",
+    "questionContradiction": "Your message lists conflicting technical constraints. Which constraint should we follow?"
+  },
+  {
+    "id": "budget",
+    "label": "Budget & Commercial Cap",
+    "shortLabel": "Budget",
+    "group": "constraints",
+    "priority": 9,
+    "coreQuestion": false,
+    "briefHeading": "Budget",
+    "description": "Stated budget range or ceiling (BriefReady records only what the client wrote and never estimates prices).",
+    "rules": [
+      { "id": "BG-01", "type": "regex", "pattern": "(?:\\$|€|£|₹|usd\\s*|eur\\s*|gbp\\s*|inr\\s*|rs\\.?\\s*)\\d[\\d,]*(?:\\.\\d+)?(?:\\s*[kKmM])?(?:\\s*(?:-|to|–)\\s*(?:\\$|€|£|₹)?\\d[\\d,]*(?:\\.\\d+)?(?:\\s*[kKmM])?)?" },
+      { "id": "BG-02", "type": "regex", "pattern": "\\b\\d[\\d,]*(?:\\.\\d+)?(?:\\s*[kK])?\\s*(?:usd|eur|gbp|inr|dollars|euros|pounds|rupees)\\b" },
+      { "id": "BG-03", "type": "regex", "pattern": "\\b(budget|price|cost|spend|ceiling|cap|fee|pricing)\\b[^.,;\\n]{0,25}\\b(affordable|reasonable|cheap|low|small|tight|limited|flexible|tbd|tbc|not sure|depends|unknown|open|if budget allows)\\b", "forceVague": true },
+      { "id": "BG-04", "type": "phrase", "terms": ["keep it affordable", "affordable", "reasonable budget", "budget allows", "if budget allows", "budget is tight", "tight budget", "low budget", "budget cap", "budget range", "fixed fee", "budget is", "budget:"] }
+    ],
+    "questionMissing": "Do you have a target budget range or cap in mind before we send a quote?",
+    "questionUnclear": "Can you share a specific budget range or ceiling for this scope?",
+    "questionContradiction": "Your request contains conflicting budget statements. What is the confirmed budget ceiling?"
+  },
+  {
+    "id": "design",
+    "label": "Design & Visual Direction",
+    "shortLabel": "Design",
+    "group": "style",
+    "priority": 10,
+    "coreQuestion": true,
+    "briefHeading": "Design Direction",
+    "description": "Concrete references (Figma file, style guide, example URLs) versus subjective words like 'modern' or 'clean'.",
+    "rules": [
+      { "id": "DS-01", "type": "phrase", "terms": ["figma file", "figma design", "attached figma", "brand guide", "brand guidelines", "style guide", "design system", "ui kit", "wireframes", "mockups", "colour palette", "color palette", "brand colors", "brand colours", "reference site", "reference sites", "match our existing", "existing branding"] },
+      { "id": "DS-02", "type": "regex", "pattern": "\\b(?:like|match|inspired by|similar to)\\s+(?:https?://)?[a-z0-9-]+\\.(?:com|co|io|org|net|design|dev|in|uk)\\b" },
+      { "id": "DS-03", "type": "regex", "pattern": "\\b(modern|simple|clean|minimal|minimalist|sleek|fresh|cool|nice|professional|premium|luxury|beautiful|eye-catching|catchy|pretty|stylish|warm|calm|friendly|bold|playful|vibrant|polished|classy|trendy|aesthetic|good-looking|intuitive|user-friendly|engaging|sharp|crisp)\\b" },
+      { "id": "DS-04", "type": "phrase", "terms": ["look and feel", "visual style", "design style", "feel", "aesthetic"] }
+    ],
+    "questionMissing": "Do you have a Figma file, brand guide, or 2–3 reference sites showing the look you want?",
+    "questionUnclear": "Which 2–3 sites or brand guidelines show the exact look and feel you want?",
+    "questionContradiction": "Your visual direction mentions conflicting styles. Which references take priority?"
+  }
+]

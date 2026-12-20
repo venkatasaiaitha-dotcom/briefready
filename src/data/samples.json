@@ -1,0 +1,302 @@
+[
+  {
+    "id": "S01",
+    "title": "Modern website quickly (PDF benchmark)",
+    "category": "Vague baseline",
+    "isSynthetic": true,
+    "text": "Build a modern website quickly",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "design": "Unclear",
+      "deadline": "Unclear",
+      "pages": "Missing",
+      "features": "Missing",
+      "content": "Missing",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "constraints": "Missing",
+      "budget": "Missing"
+    },
+    "notes": "Canonical Round 1 PDF example. Confirms only the deliverable type; flags 'modern' and 'quickly' as vague/Unclear; marks all unsettled decisions Missing."
+  },
+  {
+    "id": "S02",
+    "title": "Detailed landing page",
+    "category": "Well-specified",
+    "isSynthetic": true,
+    "text": "Build a landing page with 3 sections: Hero section, Pricing page, and Contact page. Visitors need a contact form and newsletter signup. We must launch by 2027-03-15. I will provide all copy and photos by next Monday. Sarah approves final design. Build in Next.js and host on Vercel; must be mobile-responsive and WCAG AA accessible. Budget is $3,500. Follow our attached Figma file. Done when deployed to Vercel and tested on mobile and desktop.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Confirmed",
+      "features": "Confirmed",
+      "deadline": "Confirmed",
+      "content": "Confirmed",
+      "approval": "Confirmed",
+      "constraints": "Confirmed",
+      "budget": "Confirmed",
+      "design": "Confirmed",
+      "definition_of_done": "Confirmed"
+    },
+    "notes": "All 10 project decisions clearly stated with no hedges, negations, or vague adjectives."
+  },
+  {
+    "id": "S03",
+    "title": "Negated features (no blog, no login)",
+    "category": "Negation",
+    "isSynthetic": true,
+    "text": "Build a 3-page portfolio website with Home, Work, and Contact. We don't need a blog. No login is required. Launch by 2027-02-15. I will provide the text and images.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Unclear",
+      "features": "Unclear",
+      "deadline": "Confirmed",
+      "content": "Confirmed",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "constraints": "Missing",
+      "budget": "Missing",
+      "design": "Missing"
+    },
+    "notes": "Tests negation handling: 'don't need a blog' must NOT become a Confirmed blog page, and 'No login is required' must NOT become a Confirmed login feature."
+  },
+  {
+    "id": "S04",
+    "title": "Hedged future feature (maybe shop later)",
+    "category": "Hedge",
+    "isSynthetic": true,
+    "text": "We need a bakery website with a menu page and a contact form. Maybe a shop later if budget allows. Launch in 4 weeks.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Confirmed",
+      "features": "Unclear",
+      "deadline": "Confirmed",
+      "budget": "Unclear",
+      "content": "Missing",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "constraints": "Missing",
+      "design": "Missing"
+    },
+    "notes": "Tests hedge wording ('maybe ... later if budget allows') so an optional future shop downgrades features to Unclear while budget stays Unclear."
+  },
+  {
+    "id": "S05",
+    "title": "Contradiction: blog requested then removed",
+    "category": "Contradiction",
+    "isSynthetic": true,
+    "text": "We need a company website with Home, Services, About, and a blog. I will provide the text and images. Actually, scratch the blog — there will be no blog for version one. Launch by March 20, 2027.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Unclear",
+      "content": "Confirmed",
+      "deadline": "Confirmed",
+      "features": "Missing",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "constraints": "Missing",
+      "budget": "Missing",
+      "design": "Missing"
+    },
+    "notes": "Tests contradiction detection across clauses: affirmative blog mention followed by negated blog mention marks pages Unclear with both verbatim quotes."
+  },
+  {
+    "id": "S06",
+    "title": "Contradiction: date vs ASAP",
+    "category": "Contradiction",
+    "isSynthetic": true,
+    "text": "Please redesign our clinic site with appointment booking and a doctor profiles page. We need to launch by April 1, 2027. Actually, wait, we might need it ASAP instead, not sure yet.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Confirmed",
+      "features": "Confirmed",
+      "deadline": "Unclear",
+      "content": "Missing",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "constraints": "Missing",
+      "budget": "Missing",
+      "design": "Missing"
+    },
+    "notes": "Concrete deadline contradicted by vague/hedged ASAP note keeps deadline Unclear and quotes both statements."
+  },
+  {
+    "id": "S07",
+    "title": "Buzzword overload",
+    "category": "Vague terms",
+    "isSynthetic": true,
+    "text": "Make a simple, clean, sleek website ASAP with a few pages, some basic features, and a nice professional look. Budget should be reasonable.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Unclear",
+      "features": "Unclear",
+      "deadline": "Unclear",
+      "budget": "Unclear",
+      "design": "Unclear",
+      "content": "Missing",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "constraints": "Missing"
+    },
+    "notes": "Multiple vague adjectives, vague counts ('a few pages'), vague scope ('basic features'), vague timeline ('ASAP'), and vague budget ('reasonable')."
+  },
+  {
+    "id": "S08",
+    "title": "Question-style tentative request",
+    "category": "Hedge",
+    "isSynthetic": true,
+    "text": "Can you build an online course portal? Could we add student login, video hosting, and payments? Not sure about the deadline yet, maybe next quarter.",
+    "expectedLabels": {
+      "project_type": "Unclear",
+      "features": "Unclear",
+      "deadline": "Unclear",
+      "pages": "Missing",
+      "content": "Missing",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "constraints": "Missing",
+      "budget": "Missing",
+      "design": "Missing"
+    },
+    "notes": "Interrogative sentences ('Can you...', 'Could we...') are exploratory questions, not confirmed commitments."
+  },
+  {
+    "id": "S09",
+    "title": "Missing ownership & acceptance",
+    "category": "Missing decisions",
+    "isSynthetic": true,
+    "text": "Build a 5-page architecture studio site in Webflow with a project gallery and inquiry form. Target launch is June 10, 2027. Follow our attached Figma file. Must be mobile-responsive and WCAG AA accessible.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Confirmed",
+      "features": "Confirmed",
+      "deadline": "Confirmed",
+      "constraints": "Confirmed",
+      "design": "Confirmed",
+      "content": "Missing",
+      "approval": "Missing",
+      "definition_of_done": "Missing",
+      "budget": "Missing"
+    },
+    "notes": "Strong technical/design spec that still omits content ownership, decision maker, definition of done, and budget."
+  },
+  {
+    "id": "S10",
+    "title": "Multi-line chat message with noise",
+    "category": "Unmatched clauses",
+    "isSynthetic": true,
+    "text": "Hey hope you're doing great!\n- Redesign our business website\n- Add a pricing page and contact form\n- Let's hop on a call tomorrow\n- Host on Netlify\n- Keep the copy short, client supplies copy",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Confirmed",
+      "features": "Confirmed",
+      "constraints": "Confirmed",
+      "content": "Confirmed",
+      "deadline": "Missing",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "budget": "Missing",
+      "design": "Missing"
+    },
+    "notes": "Realistic chat bullets. Greeting and call request stay visible in Unmatched Clauses instead of being dropped silently."
+  },
+  {
+    "id": "S11",
+    "title": "E-commerce MVP with DoD & budget",
+    "category": "Well-specified",
+    "isSynthetic": true,
+    "text": "We need an online store on Shopify with product catalog, shopping cart, and Stripe checkout. Launch by 2027-04-20. Our team will supply copy and photography. The founder gives final approval. Budget cap is $4,500. Follow our brand style guide. Done when live and tested on mobile and desktop.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Confirmed",
+      "features": "Confirmed",
+      "deadline": "Confirmed",
+      "content": "Confirmed",
+      "approval": "Confirmed",
+      "constraints": "Confirmed",
+      "budget": "Confirmed",
+      "design": "Confirmed",
+      "definition_of_done": "Confirmed"
+    },
+    "notes": "Complete e-commerce specification verifying Shopify constraints, currency cap, ownership, approval, and mobile/desktop DoD."
+  },
+  {
+    "id": "S12",
+    "title": "Redesign with exclusions & TBD content",
+    "category": "Mixed modifiers",
+    "isSynthetic": true,
+    "text": "Redesign our marketing website keeping the current domain and URLs. Do not rebuild the old forum. Add a newsletter signup and pricing page. Eventually add multi-language support in phase 2. Who provides images is still TBD.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "constraints": "Confirmed",
+      "pages": "Unclear",
+      "features": "Unclear",
+      "content": "Unclear",
+      "deadline": "Missing",
+      "definition_of_done": "Missing",
+      "approval": "Missing",
+      "budget": "Missing",
+      "design": "Missing"
+    },
+    "notes": "Combines confirmed redesign/constraints with negated forum rebuild, phase-2 hedged feature, and TBD content ownership."
+  },
+  {
+    "id": "S13",
+    "title": "Very short vague startup ping",
+    "category": "Vague terms",
+    "isSynthetic": true,
+    "text": "Hi! Need something fresh and modern for our startup soon. Keep it affordable.",
+    "expectedLabels": {
+      "project_type": "Missing",
+      "pages": "Missing",
+      "features": "Missing",
+      "definition_of_done": "Missing",
+      "deadline": "Unclear",
+      "content": "Missing",
+      "approval": "Missing",
+      "constraints": "Missing",
+      "budget": "Unclear",
+      "design": "Unclear"
+    },
+    "notes": "Notice 'something' never names a website or app, so even project_type stays Missing while vague style/time/budget words trigger Unclear."
+  },
+  {
+    "id": "S14",
+    "title": "Event site with XSS string & INR budget",
+    "category": "Security & locale",
+    "isSynthetic": true,
+    "text": "Need a 2-page event website with RSVP form by 2027-05-01. Please show <script>alert('xss')</script> as a literal sample string on the docs note. No payment gateway needed. Budget is ₹45,000. Priya will handle final sign-off.",
+    "expectedLabels": {
+      "project_type": "Confirmed",
+      "pages": "Confirmed",
+      "features": "Unclear",
+      "deadline": "Confirmed",
+      "budget": "Confirmed",
+      "approval": "Confirmed",
+      "content": "Missing",
+      "definition_of_done": "Missing",
+      "constraints": "Missing",
+      "design": "Missing"
+    },
+    "notes": "Security test: pasted script tag must render strictly as inert plain text. Verifies INR (₹) currency parsing and negated payment gateway."
+  },
+  {
+    "id": "S15",
+    "title": "Yoga studio with unmatched extras",
+    "category": "Unmatched clauses",
+    "isSynthetic": true,
+    "text": "We run a local yoga studio in Austin and just moved into a bigger space. Looking for a warm, calm feel with a booking widget and class schedule page. Our landlord wants a printed poster too. Deadline is flexible. Our manager Rahul approves everything.",
+    "expectedLabels": {
+      "project_type": "Missing",
+      "pages": "Confirmed",
+      "features": "Confirmed",
+      "design": "Unclear",
+      "deadline": "Unclear",
+      "approval": "Confirmed",
+      "content": "Missing",
+      "definition_of_done": "Missing",
+      "constraints": "Missing",
+      "budget": "Missing"
+    },
+    "notes": "Never names website/app explicitly, includes unmatched studio context and printed poster mention surfaced in Unmatched Clauses."
+  }
+]

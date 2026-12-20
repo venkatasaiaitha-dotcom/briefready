@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f7f5f0;
+  --bg-subtle: #efeae0;
+  --surface: #ffffff;
+  --surface-elevated: #fcfbf8;
+  --border: #e3ddd0;
+  --border-strong: #cdc5b4;
+  --ink: #1a1916;
+  --ink-secondary: #4c483f;
+  --ink-muted: #6f6a5e;
+  --accent: #1a1916;
+  --accent-hover: #2f2d28;
+  --accent-fg: #f7f5f0;
+
+  --confirmed-fg: #146c43;
+  --confirmed-bg: #e9f5ee;
+  --confirmed-border: #b8dfc8;
+  --confirmed-mark: rgba(20, 108, 67, 0.14);
+
+  --unclear-fg: #8c5200;
+  --unclear-bg: #fef4df;
+  --unclear-border: #edd095;
+  --unclear-mark: rgba(217, 136, 15, 0.19);
+  --vague-underline: #c97d0c;
+
+  --missing-fg: #9f2532;
+  --missing-bg: #fdecef;
+  --missing-border: #efc2c7;
+  --contradiction-mark: rgba(166, 44, 55, 0.15);
+
+  --unmatched-fg: #4b473e;
+  --unmatched-bg: #efece5;
+  --unmatched-border: #d8d1c2;
+  --unmatched-mark: rgba(111, 106, 94, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(26, 25, 22, 0.04);
+  --shadow-md: 0 6px 24px -6px rgba(26, 25, 22, 0.08), 0 1px 3px rgba(26, 25, 22, 0.05);
+  --shadow-lg: 0 20px 50px -16px rgba(26, 25, 22, 0.18), 0 4px 12px rgba(26, 25, 22, 0.06);
+  --ring: rgba(26, 25, 22, 0.18);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #131210;
+  --bg-subtle: #191714;
+  --surface: #1d1b18;
+  --surface-elevated: #24211d;
+  --border: #302d27;
+  --border-strong: #464138;
+  --ink: #f2efe9;
+  --ink-secondary: #cbc5b8;
+  --ink-muted: #9e9788;
+  --accent: #f2efe9;
+  --accent-hover: #e2ddd2;
+  --accent-fg: #131210;
+
+  --confirmed-fg: #6fd39e;
+  --confirmed-bg: #13281d;
+  --confirmed-border: #25523a;
+  --confirmed-mark: rgba(111, 211, 158, 0.22);
+
+  --unclear-fg: #f4be66;
+  --unclear-bg: #2e220c;
+  --unclear-border: #5c4317;
+  --unclear-mark: rgba(244, 190, 102, 0.24);
+  --vague-underline: #e5a336;
+
+  --missing-fg: #f38a94;
+  --missing-bg: #32161b;
+  --missing-border: #5f2831;
+  --contradiction-mark: rgba(243, 138, 148, 0.24);
+
+  --unmatched-fg: #d0cabd;
+  --unmatched-bg: #27241f;
+  --unmatched-border: #3d3932;
+  --unmatched-mark: rgba(180, 173, 159, 0.2);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 28px -8px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 24px 60px -16px rgba(0, 0, 0, 0.72);
+  --ring: rgba(242, 239, 233, 0.28);
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg);
+    color: var(--ink);
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  ::selection {
+    background-color: var(--unclear-mark);
+    color: var(--ink);
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+  font-optical-sizing: auto;
+}
+
+.font-mono-meta {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.paper-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.paper-card-elevated {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.highlight-flash {
+  animation: highlightPulse 1.4s ease-out;
+}
+
+@keyframes highlightPulse {
+  0% {
+    box-shadow: 0 0 0 3px var(--unclear-border);
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modalIn 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Custom subtle scrollbars for split pane */
+.subtle-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.subtle-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.subtle-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--border-strong);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
