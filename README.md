@@ -73,6 +73,7 @@ npm run preview    # Serve dist/ locally
 
 ## Quick Links
 
-- **Live deployment:** *(Add Vercel URL after deployment)*
-- **Source repository:** *(Add public GitHub URL after push)*
-- **License note:** All third-party packages are open-source (MIT/Apache); fonts loaded from Google Fonts (`Newsreader`, `Inter`, `JetBrains Mono`) with system fallbacks.
+- **Live deployment:** https://briefready-eight-nu.vercel.app
+- **Source repository:** https://github.com/venkatasaiaitha-dotcom/briefready
+- **Complete project guide (PDF):** [BriefReady_Complete_Project_Guide.pdf](./BriefReady_Complete_Project_Guide.pdf)
+- **License note:** All third-party packages are open-source (MIT/Apache-2.0/ISC); fonts loaded from Google Fonts (`Newsreader`, `Inter`, `JetBrains Mono`) with system fallbacks.
