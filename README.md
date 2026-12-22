@@ -1,6 +1,6 @@
 # BriefReady
 
-**Team:** Unvague — Aitha Venkata Sai & Ravuri Pranitha (SR University, CSE, 2nd Year)  
+**Team:** Problem Solvers — Aitha Venkata Sai & Ravuri Pranitha (SR University, CSE, 2nd Year)  
 **Stage:** Round 2 Submission — *The Build*  
 **Tagline:** Find the missing decisions before work starts—without inventing answers.
 
@@ -75,5 +75,5 @@ npm run preview    # Serve dist/ locally
 
 - **Live deployment:** https://briefready-eight-nu.vercel.app
 - **Source repository:** https://github.com/venkatasaiaitha-dotcom/briefready
-- **Complete project guide (PDF):** [BriefReady_Complete_Project_Guide.pdf](./BriefReady_Complete_Project_Guide.pdf)
+- **Submission documentation (PDF):** [BriefReady_Round2_Submission.pdf](./BriefReady_Round2_Submission.pdf)
 - **License note:** All third-party packages are open-source (MIT/Apache-2.0/ISC); fonts loaded from Google Fonts (`Newsreader`, `Inter`, `JetBrains Mono`) with system fallbacks.

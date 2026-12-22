@@ -61,7 +61,7 @@ export function InfoModal({ activeTab, onChangeTab, onClose, invariants }: InfoM
               BriefReady — Build Reference
             </h2>
             <p className="font-mono-meta mt-0.5 text-[11px]" style={{ color: 'var(--ink-muted)' }}>
-              Team Unvague · Engine {ENGINE_VERSION} · Round 2 Build
+              Team Problem Solvers · Engine {ENGINE_VERSION} · Round 2 Build
             </p>
           </div>
           <button
@@ -287,7 +287,7 @@ export function InfoModal({ activeTab, onChangeTab, onClose, invariants }: InfoM
                 style={{ backgroundColor: 'var(--surface-elevated)', borderColor: 'var(--border)' }}
               >
                 <h3 className="font-semibold" style={{ color: 'var(--ink)' }}>
-                  Team Unvague · SR University (CSE, 2nd Year)
+                  Team Problem Solvers · SR University (CSE, 2nd Year)
                 </h3>
                 <div className="mt-2.5 grid gap-3 sm:grid-cols-2">
                   <div

@@ -1,14 +1,12 @@
-# Team Contributions — Team Unvague
+# Team Contributions — Team Problem Solvers
 
-Per **General Rules #14 and #16**, each team member must accurately state their role and personal contribution, and both members must be able to explain and defend the full product.
-
-> **Action required before submission:** Both teammates should review the statements below and adjust them to reflect any exact edits, testing sessions, demo recording, or deployment actions completed personally during the build window.
+Per **General Rules #14 and #16**, each team member states their role and personal contribution below, and both members share responsibility for reviewing and explaining the full product.
 
 ---
 
 ## Team Details
 
-- **Team Name:** Unvague
+- **Team Name:** Problem Solvers
 - **College / Dept / Year:** SR University, CSE, 2nd Year
 - **Project:** BriefReady — Project Brief Review
 

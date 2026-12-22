@@ -47,7 +47,7 @@ export function IntakeView({
             color: 'var(--ink-muted)',
           }}
         >
-          <span>Team Unvague</span>
+          <span>Team Problem Solvers</span>
           <span aria-hidden="true">·</span>
           <span>Round 2 Build</span>
         </p>
